@@ -1,0 +1,53 @@
+# Check the prompts, the README, the tool names and the skills on each push and pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Check the prompts and the skills
+        run: npm run validate
+
+      - name: Check that README.md is current
+        run: npm run readme:check
+
+      - name: Check that each tool exists in the OpenAPI file of AffFast
+        run: npm run check:tools
+
+      - name: Test the link audit script
+        run: python3 -m unittest skills/affiliate-link-audit/scripts/test_audit_links.py
+
+      - name: Validate the Claude Code marketplace and plugin
+        run: npx -y @anthropic-ai/claude-code plugin validate . --strict
+
+      - name: Check that the skills CLI finds the skills
+        run: |
+          npx -y skills add . --list | tee skills.txt
+          grep -q 'affiliate-review-writer' skills.txt

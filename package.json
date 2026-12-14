@@ -1,0 +1,24 @@
+{
+  "name": "affiliate-marketing-prompts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free prompts and agent skills for affiliate marketing. Copy them into ChatGPT, Claude or Gemini.",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "homepage": "https://afffast.com/ai/prompts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afffast/affiliate-marketing-prompts.git"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "readme": "node scripts/readme.mjs",
+    "readme:check": "node scripts/readme.mjs --check",
+    "check:tools": "node scripts/check-tools.mjs",
+    "test": "npm run validate && npm run readme:check && python3 -m unittest skills/affiliate-link-audit/scripts/test_audit_links.py",
+    "build": "npm run validate && npm run readme"
+  },
+  "devDependencies": {
+    "yaml": "2.9.1"
+  }
+}

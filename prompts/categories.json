@@ -1,0 +1,91 @@
+[
+  {
+    "id": "content",
+    "title": "Affiliate review and content prompts",
+    "mark": "review",
+    "text": "Reviews, comparisons, roundups and buying guides that readers trust.",
+    "works_with": "any",
+    "callout": "Your own numbers make a review more trustworthy. AffFast shows which of your pages earn, so you know which reviews to improve first."
+  },
+  {
+    "id": "seo",
+    "title": "SEO prompts for affiliate sites",
+    "mark": "SEO",
+    "text": "Keywords, briefs, titles and links for pages that earn from search.",
+    "works_with": "any",
+    "callout": "Rankings are only half of the story. AffFast shows the revenue of each page across all your networks, so you know which SEO work pays."
+  },
+  {
+    "id": "research",
+    "title": "Affiliate program research prompts",
+    "mark": "program research",
+    "text": "Find programs, read terms, check the math and ask for better rates.",
+    "works_with": "any",
+    "callout": "Compare programs with your real data. AffFast puts the earnings, the rejection rate and the earnings per click of all your networks in one place."
+  },
+  {
+    "id": "email-social",
+    "title": "Email, video and social prompts for affiliates",
+    "mark": "Email, video and social",
+    "text": "Newsletters, video scripts and posts that help first and disclose.",
+    "works_with": "any",
+    "callout": "Know which email, post or video makes the sale. AffFast links carry SubIDs and UTM tags, and the sale comes back to the right campaign."
+  },
+  {
+    "id": "compliance",
+    "title": "Affiliate disclosure and compliance prompts",
+    "mark": "disclosure",
+    "text": "Disclosure lines, link tags and checks. Not legal advice.",
+    "works_with": "any",
+    "callout": "These prompts are a start and not legal advice. AffFast keeps your links in one place, so a change of a link or a rule is one change and not fifty."
+  },
+  {
+    "id": "reports",
+    "title": "Revenue and reports",
+    "mark": "Revenue",
+    "works_with": "afffast",
+    "text": "Totals, trends and forecasts across all your networks, in one currency."
+  },
+  {
+    "id": "pages",
+    "title": "Pages and campaigns",
+    "mark": "Pages",
+    "works_with": "afffast",
+    "text": "See which links, SubIDs and UTM campaigns make the sales, and which pages when the browser sends them. This needs AffFast links."
+  },
+  {
+    "id": "programs",
+    "title": "Programs and deals",
+    "mark": "Programs",
+    "works_with": "afffast",
+    "text": "Find your best programs, the changes of their terms and their new deals."
+  },
+  {
+    "id": "payouts",
+    "title": "Commission and payouts",
+    "mark": "Commission",
+    "works_with": "afffast",
+    "text": "Find stuck commission and see what each network owes you."
+  },
+  {
+    "id": "health",
+    "title": "Health and operations",
+    "mark": "Health",
+    "works_with": "afffast",
+    "text": "Check your syncs, webhooks, destinations and plan usage."
+  },
+  {
+    "id": "links",
+    "title": "Links",
+    "mark": "Links",
+    "works_with": "afffast",
+    "text": "Make and find tracking links in the chat."
+  },
+  {
+    "id": "docs",
+    "title": "Help from the docs",
+    "mark": "Help",
+    "works_with": "afffast",
+    "text": "Ask how to do a task. The app reads the AffFast docs."
+  }
+]

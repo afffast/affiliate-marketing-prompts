@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AffFast docs
+    url: https://docs.afffast.com/docs
+    about: Guides and the API reference of AffFast.
+  - name: AffFast support
+    url: mailto:support@afffast.com
+    about: Questions about your AffFast account, plan or data.

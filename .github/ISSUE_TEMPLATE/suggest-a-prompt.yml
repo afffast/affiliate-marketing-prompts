@@ -1,0 +1,55 @@
+name: Suggest a prompt
+description: Suggest a new prompt for the library. A pull request is even better.
+title: "Prompt: "
+labels: ["prompt"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A maintainer reads each suggestion. The best prompts do one clear job and work as they are: no blank to fill in. The prompt asks the AI app to ask you for the facts.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Reviews and content
+        - SEO
+        - Program research
+        - Email, video and social
+        - Disclosure and compliance
+        - Your own affiliate data (AffFast)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Short. For example "Honest product review".
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: The prompt
+      description: The full text. Do not use [brackets] for a value. Tell the AI app to ask for it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What job does it do, and who needs it?
+    validations:
+      required: true
+  - type: input
+    id: tested
+    attributes:
+      label: Where did you test it?
+      description: The AI app, for example Claude, ChatGPT or Gemini.
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: I agree that my prompt is under the license CC BY 4.0 of this repository.
+          required: true
