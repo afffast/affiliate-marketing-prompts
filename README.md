@@ -38,7 +38,7 @@ Each prompt works as it is. It has no blank to fill in. The AI app asks you for 
 
 <!-- prompts:start -->
 
-**97 prompts in 12 categories.** 61 work in any AI app. The others read your own data with AffFast.
+**99 prompts in 12 categories.** 61 work in any AI app. The others read your own data with AffFast.
 
 ## Prompts for any AI app
 
@@ -224,6 +224,7 @@ Find stuck commission and see what each network owes you.
 | [What each network owes you](prompts/payouts/network-balances.md) | `list_payouts` |
 | [Payouts of the last 6 months](prompts/payouts/payouts-last-6-months.md) | `list_payouts` |
 | [Why a sale changed](prompts/payouts/conversion-history.md) | `search`, `list_conversion_history` |
+| [Find lost commission](prompts/payouts/lost-commission.md) | `list_findings`, `get_missed_revenue`, `get_match_rate_stats`, `list_claims` |
 
 More on the website: [Commission and payouts](https://afffast.com/ai/prompts/payouts?utm_source=github&utm_medium=readme&utm_campaign=affiliate-marketing-prompts)
 
@@ -250,6 +251,7 @@ Make and find tracking links in the chat.
 | --- | --- |
 | [Make a tracking link](prompts/links/make-tracking-link.md) | `list_programs`, `create_link` |
 | [Find a link and its clicks](prompts/links/find-my-link.md) | `list_links` |
+| [Check link health](prompts/links/link-health.md) | `list_links`, `list_anomalies` |
 
 More on the website: [Links](https://afffast.com/ai/prompts/links?utm_source=github&utm_medium=readme&utm_campaign=affiliate-marketing-prompts)
 
